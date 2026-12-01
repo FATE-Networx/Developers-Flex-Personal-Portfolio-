@@ -1,0 +1,31 @@
+{
+  "projects": [
+    { "title": "Maison Étoile", "category": "Italian restaurant",
+      "description": "An Italian-style restaurant website where customers browse the menu and send their order straight to the restaurant on WhatsApp.",
+      "tech": ["HTML", "CSS", "JavaScript"], "features": ["WhatsApp ordering system", "Fully responsive layout"],
+      "url": "https://restaurant-maison-etoile.netlify.app/" },
+    { "title": "Thrift Fashion Store", "category": "Clothing store, team project",
+      "description": "A clothing brand that sells quality second-hand clothes at very low prices, so more people can afford good fashion.",
+      "tech": ["HTML", "CSS", "JavaScript", "jQuery", "JSON"], "features": ["Product filtering powered by JSON", "Product detail pages and cart", "Store locator with date and time", "Fully responsive"],
+      "url": "https://thriftfasionstore.netlify.app/" },
+    { "title": "Alberto Watch Company", "category": "Watch store, team project",
+      "description": "A watch store that sells brands, repairs watches and offers its own watches and clocks at reasonable prices.",
+      "tech": ["HTML", "CSS", "JavaScript", "jQuery", "JSON"], "features": ["Product filtering powered by JSON", "Product detail pages and cart", "Store locator with date and time", "Fully responsive"],
+      "url": "https://albertowatchstore.netlify.app/" }
+  ],
+  "skills": [
+    { "name": "HTML5", "note": "Semantic, accessible page structure." },
+    { "name": "CSS3", "note": "Responsive layouts, animation and clean design systems." },
+    { "name": "JavaScript", "note": "Filtering, carts, ordering flows and date and time features." },
+    { "name": "jQuery", "note": "DOM scripting and rendering pages from JSON data." },
+    { "name": "Bootstrap", "note": "Fast, reliable responsive builds." },
+    { "name": "JSON", "note": "Data-driven product lists and detail pages." },
+    { "name": "Git", "note": "Version control and working with a team." },
+    { "name": "SEO", "note": "Search engine optimization: structure, metadata and speed that help your site get found." }
+  ],
+  "journey": [
+    { "when": "Now", "title": "Frontend web developer", "text": "Building responsive websites and taking on freelance projects." },
+    { "when": "Academy", "title": "Team projects", "text": "Built the Thrift Fashion Store and Alberto Watch Company websites together with my team." },
+    { "when": "In progress", "title": "Aptech Learning", "text": "Studying for a software engineering diploma." }
+  ]
+}
